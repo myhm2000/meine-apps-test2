@@ -5,11 +5,11 @@
    - Startet die App auch ohne Internet (Seiten und Programmdateien aus dem Zwischenspeicher).
    - Anfragen an den Hub (andere Adresse) werden NICHT abgefangen und nie zwischengespeichert.
    - Eine neue Version wartet, bis die App sie mit „Jetzt aktualisieren“ aktiviert. */
-const VERSION = 'aff70b183dad';
+const VERSION = 'e79dc5635836';
 const PRAEFIX = 'ma-test2.testapp.';
 const CACHE = PRAEFIX + VERSION;
 /** Alle Dateien dieser Version; der Build trägt sie ein. So startet die App schon nach dem ersten Besuch offline. */
-const DATEIEN = ["./","./assets/index-BiaVs6um.js","./assets/index-Dve2SJ-S.css","./assets/jsQR-BBbtfE2O.js","./icon-180.png","./icon-192.png","./icon-512.png","./index.html","./manifest.webmanifest"];
+const DATEIEN = ["./","./assets/index-Dve2SJ-S.css","./assets/index-Qd9x2FJz.js","./assets/jsQR-BF9fKYF2.js","./icon-180.png","./icon-192.png","./icon-512.png","./index.html","./manifest.webmanifest"];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(CACHE).then((c) => c.addAll(DATEIEN)));
