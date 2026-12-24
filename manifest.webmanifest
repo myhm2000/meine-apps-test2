@@ -1,13 +1,13 @@
 {
-  "name": "Tagebuch · Meine Apps (Testumgebung)",
-  "short_name": "Tagebuch Test",
-  "description": "Persönliches Tagebuch in Markdown, verschlüsselt abgeglichen",
+  "name": "ScanFlow · Meine Apps (Testumgebung)",
+  "short_name": "ScanFlow Test",
+  "description": "Dokumente scannen und als PDF in Google Drive ablegen (Machbarkeitstest)",
   "lang": "de",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#f4f6f8",
-  "theme_color": "#5b4b8a",
+  "background_color": "#f3f4f6",
+  "theme_color": "#22272e",
   "icons": [
     {
       "src": "icon-192.png",
